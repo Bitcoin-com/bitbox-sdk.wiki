@@ -1,7 +1,7 @@
 
 * [Address](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Address-Class-v1-Spec)
 * [Bitcoin Cash](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Bitcoin-Cash-Class-v1-Spec)
-* [Block](https://github.com/bigearth/bitbox-cli/wiki/Block-Class-v1-Spec)
+* [Block](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Block-Class-v1-Spec)
 * [Blockchain](https://github.com/bigearth/bitbox-cli/wiki/Blockchain-Class-v1.0-Spec)
 * [Control](https://github.com/bigearth/bitbox-cli/wiki/Crypto-Class-v1.0-Spec)
 * [Crypto](https://github.com/bigearth/bitbox-cli/wiki/Crypto-Class-v1.0-Spec)
