@@ -3,7 +3,7 @@
 * [Bitcoin Cash](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Bitcoin-Cash-Class-v1-Spec)
 * [Block](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Block-Class-v1-Spec)
 * [Blockchain](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Blockchain-Class-v1.0-Spec)
-* [Control](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Crypto-Class-v1.0-Spec)
+* [Control](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Control-Class-v1.0-Spec)
 * [Crypto](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Crypto-Class-v1.0-Spec)
 * [ECPair](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/ECPair-Class-v1.0-Spec)
 * [Generating](https://github.com/Bitcoin-com/bitbox-javascript-sdk/wiki/Generating-Class-v1.0-Spec)
