@@ -66,3 +66,54 @@
 #### Return Value
 
 * hex: `String`
+
+### bip66.encode
+
+#### Arguments
+
+* r: `Buffer`
+* s: `Buffer`
+
+#### Return Value
+
+* DER: `Buffer`
+
+### bip66.decode
+
+#### Arguments
+
+* DER: `Buffer`
+
+#### Return Value
+
+* decoded: `Object`
+
+### bip66.check
+
+#### Arguments
+
+* DER: `Buffer`
+
+#### Return Value
+
+* valid: `Boolean`
+
+### bip68.encode
+
+#### Arguments
+
+* config: `Object`
+
+#### Return Value
+
+* hex: `String`
+
+### bip68.decode
+
+#### Arguments
+
+* hex: `String`
+
+#### Return Value
+
+* details: `Object`
